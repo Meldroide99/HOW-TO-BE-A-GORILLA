@@ -1,5 +1,5 @@
 // Service Worker — caché offline para la app de entrenamiento
-var CACHE_NAME = 'entreno-cache-v14';
+var CACHE_NAME = 'entreno-cache-v15';
 var ASSETS = [
   './',
   './index.html',
