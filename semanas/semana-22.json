@@ -1,0 +1,1012 @@
+{
+ "format": "mel-week-v1",
+ "num": 22,
+ "label": "Semana 22 · Arranque",
+ "monday": "2026-12-14",
+ "sub": "X bici Z2 · J fuerza completa · V carrera Z2 · entreno a partir de las 18:00 · comidas de J a D",
+ "days": {
+  "miercoles": {
+   "type": "trote",
+   "name": "Bici indoor Z2 · 45-50'",
+   "sub": "Primer día · pulso 125–145",
+   "pace": "—",
+   "segments": [
+    {
+     "b": "10'",
+     "c": "soft",
+     "d": "Calentamiento progresivo, cadencia cómoda",
+     "p": "pulso <125"
+    },
+    {
+     "b": "30-35'",
+     "c": "soft",
+     "d": "Z2 estable. Cadencia 85-95 rpm. Puedes hablar.",
+     "p": "pulso 125–145"
+    },
+    {
+     "b": "5'",
+     "c": "soft",
+     "d": "Vuelta a la calma + estirar flexor de cadera",
+     "p": "pulso <120"
+    }
+   ],
+   "note": "Hoy solo toca volver. Si a los 30' vas bien, llega a 50'. Si no, 35' y listo.",
+   "flag": "Si el pulso sube de 145 con poca carga, baja resistencia."
+  },
+  "jueves": {
+   "type": "strength",
+   "name": "Fuerza cuerpo completo · 40'",
+   "sub": "18:00 · vuelta a la barra · RIR 3",
+   "exercises": [
+    {
+     "n": "Calentamiento: movilidad cadera + 5' bici",
+     "sets": 1,
+     "reps": "8'",
+     "bw": true,
+     "core": true
+    },
+    {
+     "n": "Sentadilla trasera",
+     "sets": 3,
+     "reps": "5",
+     "w": 65,
+     "up": true,
+     "rir": "3",
+     "note": "Peso de partida tras el parón. Edítalo. Lumbar activa."
+    },
+    {
+     "n": "Press banca",
+     "sets": 3,
+     "reps": "5",
+     "w": 60,
+     "up": true,
+     "rir": "3"
+    },
+    {
+     "n": "Dominadas",
+     "sets": 3,
+     "reps": "fallo-3",
+     "bw": true,
+     "rir": "3"
+    },
+    {
+     "n": "Peso muerto rumano",
+     "sets": 2,
+     "reps": "8",
+     "w": 60,
+     "up": true,
+     "rir": "3",
+     "note": "Espalda larga."
+    },
+    {
+     "n": "Hip thrust con barra",
+     "sets": 3,
+     "reps": "10",
+     "w": 60,
+     "up": true,
+     "rir": "2",
+     "note": "⭐ Esta semana solo hay un día de fuerza: dosis única. Desde la S23, 2×/semana."
+    },
+    {
+     "n": "Dead bug",
+     "sets": 3,
+     "reps": "10/lado",
+     "core": true
+    },
+    {
+     "n": "Plancha lateral",
+     "sets": 2,
+     "reps": "30s/lado",
+     "core": true
+    }
+   ],
+   "note": "Primera fuerza en un mes. Agujetas seguras: por eso RIR 3 y pocas series.",
+   "flag": "Mínimo: sentadilla, hip thrust y core."
+  },
+  "viernes": {
+   "type": "trote",
+   "name": "Carrera Z2 · 25-30'",
+   "sub": "18:00 · primer rodaje · pulso <150",
+   "pace": "6:15",
+   "segments": [
+    {
+     "b": "25-30'",
+     "c": "soft",
+     "d": "Trote muy suave. Si el pulso pasa de 150, camina 1' y sigue.",
+     "p": "pulso <150"
+    },
+    {
+     "b": "5'",
+     "c": "soft",
+     "d": "Estirar gemelo, sóleo y flexor de cadera",
+     "p": "—"
+    }
+   ],
+   "note": "A las 18:00 ya es de noche: si hay hielo o el suelo resbala, haz bici Z2 45' en su lugar.",
+   "flag": "Espinilla: si duele al apoyar, paras y terminas en bici."
+  }
+ },
+ "extras": [
+  {
+   "type": "trote",
+   "prio": 1,
+   "name": "Bici Z2 · fin de semana",
+   "sub": "45-60' · pulso 125–145",
+   "segments": [
+    {
+     "b": "45-60'",
+     "c": "soft",
+     "d": "Bici suave o caminata larga.",
+     "p": "Z2"
+    }
+   ],
+   "note": "Opcional pero recomendable: llegas al lunes con 4 sesiones.",
+   "flag": "Si hay muchas agujetas, caminata."
+  },
+  {
+   "type": "strength",
+   "prio": 2,
+   "name": "Core postural 15-20'",
+   "sub": "Cadera y anti-extensión",
+   "exercises": [
+    {
+     "n": "Estiramiento flexor de cadera",
+     "sets": 2,
+     "reps": "45s/lado",
+     "core": true
+    },
+    {
+     "n": "Dead bug",
+     "sets": 3,
+     "reps": "10/lado",
+     "core": true
+    },
+    {
+     "n": "Bird dog",
+     "sets": 3,
+     "reps": "10/lado",
+     "core": true
+    },
+    {
+     "n": "Elevación de piernas con lumbar pegada",
+     "sets": 3,
+     "reps": "12",
+     "core": true
+    },
+    {
+     "n": "Plancha lateral",
+     "sets": 3,
+     "reps": "40s/lado",
+     "core": true
+    },
+    {
+     "n": "Puente de glúteo con banda",
+     "sets": 3,
+     "reps": "20",
+     "core": true
+    }
+   ],
+   "note": "15 min, fatiga cero. Tu corrección de báscula pélvica.",
+   "flag": "Vale cualquier día."
+  }
+ ],
+ "ciclo": {
+  "weeks": [
+   {
+    "n": 1,
+    "date": "25 may",
+    "ph": "R",
+    "done": true,
+    "label": "Readaptación",
+    "t1": "Rodaje Z2 · intro",
+    "t2": "Carrera suave",
+    "incl": null,
+    "mil": 30,
+    "ht": null,
+    "dl": 80
+   },
+   {
+    "n": 2,
+    "date": "1 jun",
+    "ph": "R",
+    "done": true,
+    "label": "MEL comienza",
+    "t1": "Pirámide 1-2-3-4-3-2-1",
+    "t2": "Fartlek 15×1'/1'",
+    "incl": null,
+    "mil": 32.5,
+    "ht": null,
+    "dl": 82.5
+   },
+   {
+    "n": 3,
+    "date": "8 jun",
+    "ph": "R",
+    "done": true,
+    "label": "Marchas militares",
+    "t1": "Marcha 30km",
+    "t2": "Marcha 30km",
+    "incl": null,
+    "mil": 35,
+    "ht": null,
+    "dl": 50
+   },
+   {
+    "n": 4,
+    "date": "15 jun",
+    "ph": "M1",
+    "done": true,
+    "label": "Acumulación",
+    "t1": "3×2000m umbral",
+    "t2": "Cuestas 2×10×150m",
+    "incl": null,
+    "mil": 37.5,
+    "ht": null,
+    "dl": 87.5
+   },
+   {
+    "n": 5,
+    "date": "22 jun",
+    "ph": "M1",
+    "done": true,
+    "label": "En casa · 5/5",
+    "t1": "Fartlek 4×(2'/3')",
+    "t2": "Series 12×400m",
+    "incl": null,
+    "mil": null,
+    "ht": null,
+    "dl": null
+   },
+   {
+    "n": 0,
+    "date": "29 jun",
+    "ph": "D",
+    "done": true,
+    "label": "Mudanza · descarga",
+    "t1": "Lo que se pudo",
+    "t2": "—",
+    "incl": null,
+    "mil": null,
+    "ht": null,
+    "dl": null
+   },
+   {
+    "n": 6,
+    "date": "6 jul",
+    "ph": "M2",
+    "done": true,
+    "label": "Reinicio fuerza clásica",
+    "t1": "Tempo → 4.5k rápidos",
+    "t2": "Series 200/400",
+    "incl": 30,
+    "mil": 30,
+    "ht": null,
+    "dl": 90
+   },
+   {
+    "n": 7,
+    "date": "13 jul",
+    "ph": "M2",
+    "done": true,
+    "label": "Hipertrofia · 5/5",
+    "t1": "Tempo 2×14'",
+    "t2": "5×1000m",
+    "incl": 30,
+    "mil": 30,
+    "ht": 70,
+    "dl": 90
+   },
+   {
+    "n": 8,
+    "date": "20 jul",
+    "ph": "M2",
+    "done": true,
+    "label": "Consolidación · 4/5",
+    "t1": "Tempo 2×15'",
+    "t2": "5×1000 (pendiente)",
+    "incl": 30,
+    "mil": 30,
+    "ht": 70,
+    "dl": 92.5
+   },
+   {
+    "n": 9,
+    "date": "27 jul",
+    "ph": "D",
+    "done": true,
+    "label": "DESCARGA · 5/5",
+    "t1": "Bici Z2 60'",
+    "t2": "Fartlek 12×1'/1'",
+    "incl": 30,
+    "mil": 30,
+    "ht": 60,
+    "dl": 85
+   },
+   {
+    "n": 10,
+    "date": "3 ago",
+    "ph": "V",
+    "done": true,
+    "label": "Aire libre · 3/5",
+    "t1": "—",
+    "t2": "Fartlek 15×1'/1'",
+    "incl": null,
+    "mil": 4.5,
+    "ht": "BW",
+    "dl": null
+   },
+   {
+    "n": 11,
+    "date": "10 ago",
+    "ph": "V",
+    "done": true,
+    "label": "Vacaciones · 2/5",
+    "t1": "Z2 45-60'",
+    "t2": "—",
+    "incl": null,
+    "mil": 4.5,
+    "ht": 9,
+    "dl": null
+   },
+   {
+    "n": 12,
+    "date": "17 ago",
+    "ph": "V",
+    "done": true,
+    "label": "Vacaciones · Z2",
+    "t1": "Z2 largo",
+    "t2": "—",
+    "incl": null,
+    "mil": 4.5,
+    "ht": 9,
+    "dl": null
+   },
+   {
+    "n": 13,
+    "date": "24 ago",
+    "ph": "V",
+    "done": true,
+    "label": "Vacaciones · libre",
+    "t1": "Z2 libre",
+    "t2": "—",
+    "incl": null,
+    "mil": 4.5,
+    "ht": 9,
+    "dl": null
+   },
+   {
+    "n": 14,
+    "date": "31 ago",
+    "ph": "V",
+    "done": true,
+    "label": "Mantenimiento · 4 días",
+    "t1": "Z2 30-45'",
+    "t2": "—",
+    "incl": null,
+    "mil": 4.5,
+    "ht": 9,
+    "dl": null
+   },
+   {
+    "n": 15,
+    "date": "7 sep",
+    "ph": "M1",
+    "done": true,
+    "label": "POTENTE · 4/5",
+    "t1": "Z2 largo 65-75'",
+    "t2": "2×(5×200 + 400)",
+    "incl": null,
+    "mil": 4.5,
+    "ht": 9,
+    "dl": null
+   },
+   {
+    "n": 16,
+    "date": "14 sep",
+    "ph": "M1",
+    "done": true,
+    "label": "Split pierna/superior 5/5",
+    "t1": "Z2 55-70'",
+    "t2": "Cuestas 2×8×45'' + mini WOD",
+    "incl": null,
+    "mil": 4.5,
+    "ht": 9,
+    "dl": null
+   },
+   {
+    "n": 17,
+    "date": "21 sep",
+    "ph": "M1",
+    "done": true,
+    "label": "Pierna+WOD · 6×600 · 3/5",
+    "t1": "Z2 55-70'",
+    "t2": "6×600m · Hyrox",
+    "incl": null,
+    "mil": 4.5,
+    "ht": 9,
+    "dl": null
+   },
+   {
+    "n": 18,
+    "date": "28 sep",
+    "ph": "M1",
+    "done": true,
+    "label": "Series 3×2000 + Hyrox v2",
+    "t1": "Z2 50-65'",
+    "t2": "3×2000m · Hyrox",
+    "incl": null,
+    "mil": 4.5,
+    "ht": 9,
+    "dl": null
+   },
+   {
+    "n": 19,
+    "date": "5 oct",
+    "ph": "M1",
+    "done": true,
+    "label": "Plan de grupo · gym",
+    "t1": "Z2",
+    "t2": "Series Z5",
+    "incl": null,
+    "mil": null,
+    "ht": null,
+    "dl": null
+   },
+   {
+    "n": 20,
+    "date": "12 oct",
+    "ph": "M1",
+    "done": true,
+    "label": "Gym + series · mixta",
+    "t1": "Z2",
+    "t2": "Series 600+400",
+    "incl": null,
+    "mil": null,
+    "ht": null,
+    "dl": null
+   },
+   {
+    "n": 21,
+    "date": "19 oct",
+    "ph": "D",
+    "done": true,
+    "label": "Reenganche · luego parón",
+    "t1": "Tempo 4×6'",
+    "t2": "Fartlek 15×1'",
+    "incl": null,
+    "mil": null,
+    "ht": null,
+    "dl": null
+   },
+   {
+    "n": 22,
+    "date": "14 dic",
+    "ph": "R",
+    "done": false,
+    "label": "Arranque · X-V",
+    "t1": "Bici Z2 45-50'",
+    "t2": "Carrera Z2 25-30'",
+    "incl": null,
+    "mil": null,
+    "ht": null,
+    "dl": null
+   },
+   {
+    "n": 23,
+    "date": "21 dic",
+    "ph": "R",
+    "done": false,
+    "label": "Reenganche · Navidad",
+    "t1": "Carrera Z2 30-40'",
+    "t2": "Bici Z2 50-60'",
+    "incl": null,
+    "mil": null,
+    "ht": null,
+    "dl": null
+   },
+   {
+    "n": 24,
+    "date": "28 dic",
+    "ph": "R",
+    "done": false,
+    "label": "Reenganche II",
+    "t1": "Carrera Z2 40'",
+    "t2": "Bici Z2 60'",
+    "incl": null,
+    "mil": null,
+    "ht": null,
+    "dl": null
+   },
+   {
+    "n": 25,
+    "date": "4 ene",
+    "ph": "M1",
+    "done": false,
+    "label": "Base 1",
+    "t1": "Tirada larga 60'",
+    "t2": "Bici Z2 60-75'",
+    "incl": null,
+    "mil": null,
+    "ht": null,
+    "dl": null
+   },
+   {
+    "n": 26,
+    "date": "11 ene",
+    "ph": "M1",
+    "done": false,
+    "label": "Base 2",
+    "t1": "Tirada larga 70'",
+    "t2": "Bici Z2 75'",
+    "incl": null,
+    "mil": null,
+    "ht": null,
+    "dl": null
+   },
+   {
+    "n": 27,
+    "date": "18 ene",
+    "ph": "M1",
+    "done": false,
+    "label": "Base 3",
+    "t1": "Tirada larga 80'",
+    "t2": "Bici Z2 75'",
+    "incl": null,
+    "mil": null,
+    "ht": null,
+    "dl": null
+   },
+   {
+    "n": 28,
+    "date": "25 ene",
+    "ph": "D",
+    "done": false,
+    "label": "Descarga",
+    "t1": "Tirada larga 60'",
+    "t2": "Bici suave",
+    "incl": null,
+    "mil": null,
+    "ht": null,
+    "dl": null
+   },
+   {
+    "n": 29,
+    "date": "1 feb",
+    "ph": "M1",
+    "done": false,
+    "label": "Base 4",
+    "t1": "Tirada larga 90'",
+    "t2": "Bici Z2 75'",
+    "incl": null,
+    "mil": null,
+    "ht": null,
+    "dl": null
+   },
+   {
+    "n": 30,
+    "date": "8 feb",
+    "ph": "M2",
+    "done": false,
+    "label": "Construcción 1",
+    "t1": "Tirada larga 100'",
+    "t2": "Bloques ritmo maratón",
+    "incl": null,
+    "mil": null,
+    "ht": null,
+    "dl": null
+   },
+   {
+    "n": 31,
+    "date": "15 feb",
+    "ph": "M2",
+    "done": false,
+    "label": "Construcción 2",
+    "t1": "Tirada larga 110'",
+    "t2": "Bloques ritmo maratón",
+    "incl": null,
+    "mil": null,
+    "ht": null,
+    "dl": null
+   },
+   {
+    "n": 32,
+    "date": "22 feb",
+    "ph": "D",
+    "done": false,
+    "label": "Descarga",
+    "t1": "Tirada larga 75'",
+    "t2": "Bici suave",
+    "incl": null,
+    "mil": null,
+    "ht": null,
+    "dl": null
+   },
+   {
+    "n": 33,
+    "date": "1 mar",
+    "ph": "M2",
+    "done": false,
+    "label": "Construcción 3 · TEST media",
+    "t1": "Tirada larga 120'",
+    "t2": "TEST media ~7 mar",
+    "incl": null,
+    "mil": null,
+    "ht": null,
+    "dl": null
+   },
+   {
+    "n": 34,
+    "date": "8 mar",
+    "ph": "M2",
+    "done": false,
+    "label": "Construcción 4",
+    "t1": "Tirada larga 140'",
+    "t2": "Ritmo maratón 2×6 km",
+    "incl": null,
+    "mil": null,
+    "ht": null,
+    "dl": null
+   },
+   {
+    "n": 35,
+    "date": "15 mar",
+    "ph": "M3",
+    "done": false,
+    "label": "Específico 1",
+    "t1": "Tirada larga ~30 km",
+    "t2": "Ritmo maratón 3×5 km",
+    "incl": null,
+    "mil": null,
+    "ht": null,
+    "dl": null
+   },
+   {
+    "n": 36,
+    "date": "22 mar",
+    "ph": "M3",
+    "done": false,
+    "label": "Específico 2",
+    "t1": "Tirada larga 26 km",
+    "t2": "Ritmo maratón 12 km",
+    "incl": null,
+    "mil": null,
+    "ht": null,
+    "dl": null
+   },
+   {
+    "n": 37,
+    "date": "29 mar",
+    "ph": "D",
+    "done": false,
+    "label": "Afinamiento 1",
+    "t1": "Tirada larga 18 km",
+    "t2": "Volumen −40%",
+    "incl": null,
+    "mil": null,
+    "ht": null,
+    "dl": null
+   },
+   {
+    "n": 38,
+    "date": "5 abr",
+    "ph": "VA",
+    "done": false,
+    "label": "🎯 MARATÓN 11 abr",
+    "t1": "Rodajes cortos",
+    "t2": "Bratislava 42,195 km",
+    "incl": null,
+    "mil": null,
+    "ht": null,
+    "dl": null
+   }
+  ],
+  "meso": [
+   {
+    "ph": "M1",
+    "span": "HISTÓRICO · S1–S21",
+    "tit": "Ciclo fuerza + 12k",
+    "sub": "May–oct 2026. Base de fuerza, verano sin gym y reconstrucción. Parón en nov."
+   },
+   {
+    "ph": "R",
+    "span": "ARRANQUE + REENGANCHE · S22–S24",
+    "tit": "Volver",
+    "sub": "16 dic – 3 ene. Empieza en bici. Z2 en carrera y bici, fuerza ligera. Navidad incluida."
+   },
+   {
+    "ph": "M1",
+    "span": "BASE · S25–S29",
+    "tit": "Motor aeróbico",
+    "sub": "Ene – 7 feb. Bici indoor como volumen, 3 carreras/sem, tirada larga 60→90'."
+   },
+   {
+    "ph": "M2",
+    "span": "CONSTRUCCIÓN · S30–S34",
+    "tit": "Tiradas largas",
+    "sub": "8 feb – 14 mar. Tirada larga hasta 140', bloques a ritmo maratón. TEST de media ~7 mar."
+   },
+   {
+    "ph": "M3",
+    "span": "ESPECÍFICO · S35–S36",
+    "tit": "Ritmo maratón",
+    "sub": "15 – 28 mar. Pico de 30 km."
+   },
+   {
+    "ph": "VA",
+    "span": "AFINAMIENTO + CARRERA · S37–S38",
+    "tit": "Bratislava",
+    "sub": "Volumen abajo, piernas frescas. Maratón el 11 abr 2027.",
+    "full": true
+   }
+  ],
+  "miles": [
+   {
+    "ic": "✅",
+    "date": "may–oct",
+    "txt": "S1–S21 — Ciclo fuerza + carrera 12k. Parón en noviembre."
+   },
+   {
+    "ic": "🔁",
+    "date": "16 dic",
+    "txt": "S22 — Arranca el ciclo maratón en bici."
+   },
+   {
+    "ic": "📏",
+    "date": "~7 mar",
+    "txt": "TEST de media maratón. Decide ritmo final (5:15 o 5:30) o cambio a media."
+   },
+   {
+    "ic": "🏔️",
+    "date": "~21 mar",
+    "txt": "Tirada larga pico ~30 km."
+   },
+   {
+    "ic": "🎯",
+    "date": "11 abr",
+    "txt": "ČSOB Bratislava Marathon. Objetivo 5:15–5:30/km (3h41'–3h52'). Salida 09:00 Eurovea."
+   },
+   {
+    "ic": "📋",
+    "date": "abr–jun",
+    "txt": "2 semanas de recuperación, después base y fuerza."
+   }
+  ],
+  "str": [
+   {
+    "sem": "Mantenimiento",
+    "b": "≈65",
+    "m": "≈35",
+    "s": "≈80",
+    "d": "≈90",
+    "n": "3×5 a RIR 3. Sin buscar marcas. Edita con tus pesos reales.",
+    "old": false
+   },
+   {
+    "sem": "Máx. ant.",
+    "b": "90",
+    "m": "40",
+    "s": "100",
+    "d": "120",
+    "n": "Marcas históricas con barra",
+    "old": true
+   }
+  ],
+  "run": [
+   {
+    "ph": "R",
+    "span": "Arranque + reenganche · S22–S24",
+    "t1": "Carrera Z2 30-40'",
+    "t2": "Bici Z2 50-60'",
+    "tr": "Pulso <150",
+    "obj": "Volver a la rutina sin dolor de espinilla."
+   },
+   {
+    "ph": "M1",
+    "span": "Base · S25–S29",
+    "t1": "Tirada larga 60→90'",
+    "t2": "Bici Z2 60-75'",
+    "tr": "Z2",
+    "obj": "Volumen aeróbico. Sin calidad por ahora: se sustituye por Z2."
+   },
+   {
+    "ph": "M2",
+    "span": "Construcción · S30–S34",
+    "t1": "Tirada larga 100→140'",
+    "t2": "Bloques a ritmo maratón",
+    "tr": "Z2",
+    "obj": "Resistencia de piernas. TEST de media ~7 mar."
+   },
+   {
+    "ph": "M3",
+    "span": "Específico + afinamiento · S35–S38",
+    "t1": "Pico ~30 km",
+    "t2": "Ritmo maratón",
+    "tr": "Suave",
+    "obj": "Llegar fresco al 11 abr."
+   }
+  ],
+  "pace": [
+   [
+    "Z2 carrera",
+    "6:00–6:30/km (pulso <150)",
+    "5:50–6:15/km"
+   ],
+   [
+    "Z2 bici",
+    "pulso 125–145",
+    "—"
+   ],
+   [
+    "Ritmo maratón",
+    "5:30/km",
+    "5:15/km"
+   ],
+   [
+    "Media (test)",
+    "≈5:05–5:15/km",
+    "≈4:55–5:05/km"
+   ],
+   [
+    "MARATÓN 11 abr",
+    "3h52' (5:30)",
+    "3h41' (5:15)"
+   ]
+  ],
+  "logic": [
+   [
+    "Bici y carrera",
+    "La bici da el volumen aeróbico. La carrera prepara piernas y tibias: mínimo 3 días/semana cuando se pueda. La tirada larga no se cambia por bici."
+   ],
+   [
+    "Hielo",
+    "Si hay hielo, la carrera se hace a mediodía o pasa a bici con el mismo tiempo (salvo la tirada larga: se mueve de día)."
+   ],
+   [
+    "Espinilla",
+    "Carrera +10% por semana como máximo. Dolor al apoyar → paras y terminas en bici."
+   ],
+   [
+    "Fuerza",
+    "2 sesiones/semana, 3×5 a RIR 3. Hip thrust en las dos. Core y lumbares siempre."
+   ],
+   [
+    "Descargas",
+    "S28, S32 y S37: volumen −30/40%. Innegociables."
+   ]
+  ]
+ },
+ "comidas": {
+  "jueves": {
+   "tipo": "día de fuerza",
+   "total": 2250,
+   "nota": "Gramos de producto cocinado; te sirves tú. Kcal estimadas (±15%), contando yogur griego. Opción B (sin cerdo).",
+   "tomas": [
+    {
+     "hora": "07:30",
+     "nombre": "Desayuno",
+     "que": "4 huevos · jamón 40 g · verdura 100 g · pan 80 g",
+     "kcal": 600
+    },
+    {
+     "hora": "12:45",
+     "nombre": "Comida",
+     "que": "Crema de brócoli 250 ml · B: pollo en pepitoria 200 g + salsa 30 g · arroz 150 g · verdura 100 g. Guarda la fruta.",
+     "kcal": 730
+    },
+    {
+     "hora": "17:15",
+     "nombre": "Fruta",
+     "que": "1 pieza (~150 g), la de la comida",
+     "kcal": 75,
+     "por": "Antes de entrenar: azúcar rápido 45' antes, sin pesadez."
+    },
+    {
+     "hora": "19:30",
+     "nombre": "Cena (táper)",
+     "que": "B: muslo al horno sin piel 200 g · gremolata 1 cucharada · arroz 200 g · verdura 150 g · yogur natural o griego sin azúcar 125 g (si solo hay de sabores, no lo cojas)",
+     "kcal": 845,
+     "por": "Después de entrenar: suma proteína para recuperar."
+    }
+   ]
+  },
+  "viernes": {
+   "tipo": "día de carrera",
+   "total": 2225,
+   "nota": "Gramos de producto cocinado; te sirves tú. Kcal estimadas (±15%), contando yogur griego. Opción B (sin cerdo).",
+   "tomas": [
+    {
+     "hora": "07:30",
+     "nombre": "Desayuno",
+     "que": "4 huevos · jamón 40 g · verdura 100 g · avena cocida 300 g",
+     "kcal": 615
+    },
+    {
+     "hora": "12:45",
+     "nombre": "Comida",
+     "que": "Sopa de cebolla 250 ml, sin picatostes · B: pollo con ajo y alcaparras 200 g + salsa 30 g · arroz 200 g · verdura 100 g. Guarda la fruta.",
+     "kcal": 775
+    },
+    {
+     "hora": "17:15",
+     "nombre": "Fruta",
+     "que": "1 pieza (~150 g), la de la comida",
+     "kcal": 75,
+     "por": "Antes de entrenar: azúcar rápido 45' antes, sin pesadez."
+    },
+    {
+     "hora": "19:30",
+     "nombre": "Cena (táper)",
+     "que": "B: pasta 150 g + ragú boloñesa 200 g · queso 10 g · ensalada 150 g · yogur natural o griego sin azúcar 125 g (si solo hay de sabores, no lo cojas)",
+     "kcal": 760,
+     "por": "Después de entrenar: suma proteína para recuperar."
+    }
+   ]
+  },
+  "sabado": {
+   "tipo": "descanso",
+   "total": 2165,
+   "nota": "Gramos de producto cocinado; te sirves tú. Kcal estimadas (±15%), contando yogur griego. Opción B (sin cerdo). Si haces la bici opcional, come la fruta 45' antes de subirte.",
+   "tomas": [
+    {
+     "hora": "07:30",
+     "nombre": "Desayuno",
+     "que": "4 huevos · jamón 40 g · verdura 100 g · pan 60 g · yogur natural o griego sin azúcar 125 g (si solo hay de sabores, no lo cojas)",
+     "kcal": 700,
+     "por": "Día sin entreno: el desayuno es la toma con menos proteína."
+    },
+    {
+     "hora": "12:45",
+     "nombre": "Comida",
+     "que": "Crema de patata 200 ml · B: albóndigas de pavo 200 g + pesto 30 g (mitad) · pasta 120 g · verdura 100 g",
+     "kcal": 790
+    },
+    {
+     "hora": "13:30",
+     "nombre": "Postre",
+     "que": "1 pieza de fruta (~150 g)",
+     "kcal": 75,
+     "por": "Día sin entreno: no necesitas ese aporte, va como postre."
+    },
+    {
+     "hora": "18:30",
+     "nombre": "Cena",
+     "que": "B: pollo en salsa verde 200 g + salsa 30 g · arroz 150 g · verdura 150 g",
+     "kcal": 600
+    }
+   ]
+  },
+  "domingo": {
+   "tipo": "descanso",
+   "total": 2075,
+   "nota": "Gramos de producto cocinado; te sirves tú. Kcal estimadas (±15%), contando yogur griego. Opción B (sin cerdo).",
+   "tomas": [
+    {
+     "hora": "07:30",
+     "nombre": "Desayuno",
+     "que": "4 huevos · jamón 40 g · verdura 100 g · pan 60 g · yogur natural o griego sin azúcar 125 g (si solo hay de sabores, no lo cojas)",
+     "kcal": 700,
+     "por": "Día sin entreno: el desayuno es la toma con menos proteína."
+    },
+    {
+     "hora": "12:45",
+     "nombre": "Comida",
+     "que": "Caldo de pollo con fideos 250 ml · B: hamburguesa de pavo 180 g + queso 20 g · pan 60 g · verdura 150 g",
+     "kcal": 660
+    },
+    {
+     "hora": "13:30",
+     "nombre": "Postre",
+     "que": "1 pieza de fruta (~150 g)",
+     "kcal": 75,
+     "por": "Día sin entreno: no necesitas ese aporte, va como postre."
+    },
+    {
+     "hora": "18:30",
+     "nombre": "Cena",
+     "que": "B: pechuga 200 g · judías amarillas 150 g · arroz 200 g",
+     "kcal": 640
+    }
+   ]
+  }
+ }
+}
