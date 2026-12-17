@@ -1212,14 +1212,14 @@
     return h+'</div>';
   }
   // registro RPE + nota (solo en días marcados)
-  function registerHTML(date){
+  function registerHTML(date, isDone){
     var lg = getLog(date) || {};
     var rpe = (lg.rpe!=null && lg.rpe!=='') ? lg.rpe : null;
     var note = lg.note || '';
     var h = '<div class="reg" data-date="'+date+'">';
     h += '<div class="reg-row">';
-    h += '<button class="reg-rpe'+(rpe!=null?' set':'')+'" data-act="rpe">Esfuerzo (RPE) <b>'+(rpe!=null?rpe+'/10':'—')+'</b></button>';
-    h += '<button class="reg-note'+(note?' set':'')+'" data-act="note">'+(note?'✎ Nota':'+ Nota')+'</button>';
+    if(isDone) h += '<button class="reg-rpe'+(rpe!=null?' set':'')+'" data-act="rpe">Esfuerzo (RPE) <b>'+(rpe!=null?rpe+'/10':'—')+'</b></button>';
+    h += '<button class="reg-note'+(note?' set':'')+'" data-act="note">'+(note?'✎ Nota del día':'+ Nota del día')+'</button>';
     h += '</div>';
     if(note) h += '<div class="reg-note-txt">'+note.replace(/</g,'&lt;')+'</div>';
     h += '</div>';
@@ -1234,7 +1234,7 @@
     if(p.flag) h+='<div class="redflag"><b>⚠</b> '+p.flag+'</div>';
     var wkk = weeks[wn];
     var date = (wkk && wkk.days && wkk.days[day]) ? dateOfDayInWeek(wkk, day) : null;
-    if(date && (isDoneDate(date) || isDoneDate(doneKeyFor(wkk, day)))) h+=registerHTML(date);
+    if(date) h+=registerHTML(date, isDoneDate(date) || isDoneDate(doneKeyFor(wkk, day)));
     return h;
   }
   function dayIcon(type){
@@ -1289,7 +1289,7 @@
             setLogRPE(date,v); rerender();
           } else {
             var lg2=getLog(date)||{};
-            var input2=window.prompt('Nota de la sesión (cómo fue, molestias…):', lg2.note||'');
+            var input2=window.prompt('Nota del día (qué cambiaste, cómo fue, molestias…):', lg2.note||'');
             if(input2===null) return;
             setLogNote(date, String(input2).trim()); rerender();
           }
@@ -1565,7 +1565,7 @@
         });
         if(segs.length) body.push('  · Bloques: '+segs.join(' · '));
       }
-      if(ok && lg && lg.note) body.push('  · Nota: '+lg.note);
+      if(lg && lg.note) body.push('  · 📝 Nota: '+lg.note);
     });
     L.push('Sesiones: '+dn+'/'+total);
     L = L.concat(body);
