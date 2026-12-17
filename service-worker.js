@@ -1,5 +1,5 @@
 // Service Worker — caché offline para la app de entrenamiento
-var CACHE_NAME = 'entreno-cache-v15';
+var CACHE_NAME = 'entreno-cache-v16';
 var ASSETS = [
   './',
   './index.html',
@@ -36,7 +36,18 @@ self.addEventListener('fetch', function(event){
   var url = new URL(req.url);
   var isHTML = req.mode === 'navigate' || url.pathname.endsWith('index.html') || url.pathname.endsWith('/');
 
-  if(isHTML){
+  var isWeek = url.pathname.indexOf('/semanas/') !== -1;
+
+  if(isWeek){
+    // Semanas: siempre de la red; si no hay red, la última copia guardada
+    event.respondWith(
+      fetch(req).then(function(res){
+        var copy = res.clone();
+        caches.open(CACHE_NAME).then(function(c){ c.put(url.pathname, copy); });
+        return res;
+      }).catch(function(){ return caches.match(url.pathname); })
+    );
+  } else if(isHTML){
     // Network-first: intenta traer la versión nueva; si no hay red, usa caché
     event.respondWith(
       fetch(req).then(function(res){

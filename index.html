@@ -2194,6 +2194,34 @@
     reader.onerror = function(){ showImportMsg('Error al leer el archivo.', false); };
     reader.readAsText(file);
   }
+  // ═══════════ CARGA AUTOMÁTICA DESDE EL REPO ═══════════
+  // Lee semanas/index.json (lista de archivos) y carga las semanas nuevas o cambiadas.
+  // Solo toca mel_weeks_v1 (y el ciclo si viene); nunca el registro de entrenos.
+  function autoSyncWeeks(){
+    if(!window.fetch || location.protocol==='file:') return;
+    var noCache={cache:'no-store'};
+    fetch('semanas/index.json', noCache).then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(list){
+      if(!Array.isArray(list)) return;
+      return Promise.all(list.map(function(f){
+        return fetch('semanas/'+encodeURIComponent(f), noCache).then(function(r){ return r.ok?r.json():null; }).catch(function(){ return null; });
+      }));
+    }).then(function(objs){
+      if(!objs) return;
+      var changed=[];
+      objs.forEach(function(obj){
+        if(!obj || obj.format!=='mel-week-v1' || typeof obj.num!=='number') return;
+        var prev = weeks[obj.num];
+        if(prev && JSON.stringify(prev)===JSON.stringify(obj)) return;
+        var r = importWeekObject(obj);
+        if(r.ok) changed.push(r.label);
+      });
+      if(changed.length===0) return;
+      viewWeekNum = currentWeekNum();
+      renderAll();
+      showImportMsg('✓ Cargada automáticamente: '+changed.join(', '), true);
+    }).catch(function(){ /* sin red o sin índice: se sigue con lo guardado */ });
+  }
+
   function showImportMsg(msg, ok){
     var el=document.getElementById('import-msg');
     if(!el) return;
@@ -2376,6 +2404,7 @@
     viewWeekNum = currentWeekNum();
     renderAll();
     initTimer();
+    autoSyncWeeks();
 
     document.querySelectorAll('.bnav-item').forEach(function(t){ t.addEventListener('click', function(){ switchView(t.getAttribute('data-view')); }); });
 
